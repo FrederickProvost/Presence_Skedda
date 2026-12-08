@@ -1,4 +1,8 @@
 ﻿Booking ID,Date,Space IDs,Space Names,Start Date,End Date,Creator ID,Creator First Name,Creator Last Name,Creator Email,Occurrence Count,Cancelled,Cancelled Date
+126117793,2026-12-08T19:44:04Z,1550735,Bureau 45,2026-12-10T13:00:00Z,2026-12-10T22:00:00Z,3880288,Robin,Kowalczyk,rkowalczyk@mantrapharma.ca,1.0,,
+126117567,2026-12-08T19:39:52Z,917595,Bureau 31,2026-12-18T13:00:00Z,2026-12-18T21:30:00Z,4909825,Antonella ,Sabbagh,aSabbagh@mantrapharma.ca,1.0,,
+126112368,2026-12-08T18:02:53Z,1492225,Le Lab,2026-12-08T19:00:00Z,2026-12-08T20:00:00Z,2494551,Geneviève,Lacroix,glacroix@mantrapharma.ca,1.0,,
+126112035,2026-12-08T17:58:15Z,917591,Le Bunker,2026-12-08T18:00:00Z,2026-12-08T19:00:00Z,2263154,Réception,Mantra,receptionmantra@mantrapharma.ca,1.0,,
 126111618,2026-12-08T17:51:39Z,1492225,Le Lab,2026-12-08T18:00:00Z,2026-12-08T19:00:00Z,4766883,Sarah,Benregaya,sbenregaya@mantrapharma.ca,1.0,,
 126111447,2026-12-08T17:48:22Z,917592,Pur Plaisir,2026-12-08T20:30:00Z,2026-12-08T21:30:00Z,3676163,Stéphanie,Madore,smadore@mantrapharma.ca,1.0,,
 126110881,2026-12-08T17:39:40Z,917552,L'ABT Express,2026-12-08T17:30:00Z,2026-12-08T20:00:00Z,3035329,Laurence,Dubé,ldube@mantrapharma.ca,1.0,,
