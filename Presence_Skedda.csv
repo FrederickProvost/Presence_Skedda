@@ -1,4 +1,9 @@
 ﻿Booking ID,Date,Space IDs,Space Names,Start Date,End Date,Creator ID,Creator First Name,Creator Last Name,Creator Email,Occurrence Count,Cancelled,Cancelled Date
+126242549,2026-12-10T19:44:58Z,1492224,Lounge,2026-12-10T20:00:00Z,2026-12-10T20:30:00Z,2261244,Gabriel,Longtin,glongtin@mantrapharma.ca,1.0,,
+126241508,2026-12-10T19:21:39Z,917589,Mantra Corp,2027-02-09T16:00:00Z,2027-02-09T17:00:00Z,2263154,Réception,Mantra,receptionmantra@mantrapharma.ca,1.0,,
+126239996,2026-12-10T18:49:56Z,917593,La Créative,2026-12-10T19:30:00Z,2026-12-10T20:00:00Z,4567862,Marie-Claude ,Primeau,mcprimeau@mantrapharma.ca,1.0,,
+126239138,2026-12-10T18:30:39Z,917592,Pur Plaisir,2026-12-10T18:30:00Z,2026-12-10T19:00:00Z,4909825,Antonella ,Sabbagh,aSabbagh@mantrapharma.ca,1.0,,
+126238009,2026-12-10T18:03:32Z,917591,Le Bunker,2026-12-10T18:30:00Z,2026-12-10T19:30:00Z,2263478,Jacinthe,Perron,jperron@mantrapharma.ca,1.0,,
 126231503,2026-12-10T16:13:46Z,917553,Myriad Express,2026-12-10T16:30:00Z,2026-12-10T17:00:00Z,2663330,Sofia,Lourenço,slourenco@mantrapharma.ca,1.0,,
 126230749,2026-12-10T16:02:04Z,917591,Le Bunker,2026-12-10T16:30:00Z,2026-12-10T17:00:00Z,4098557,Chloé,Khazzaka,ckhazzaka@mantrapharma.ca,1.0,,
 126230416,2026-12-10T15:58:07Z,1445356,Bureau Fermé 8,2026-12-10T16:00:00Z,2026-12-10T17:00:00Z,4903720,Catherine ,Bréard,cbreard@mantrapharma.ca,1.0,,
