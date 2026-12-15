@@ -1,4 +1,11 @@
 ﻿Booking ID,Date,Space IDs,Space Names,Start Date,End Date,Creator ID,Creator First Name,Creator Last Name,Creator Email,Occurrence Count,Cancelled,Cancelled Date
+126454959,2026-12-15T19:33:22Z,1492224,Lounge,2026-12-15T19:30:00Z,2026-12-15T20:30:00Z,4766883,Sarah,Benregaya,sbenregaya@mantrapharma.ca,1.0,,
+126454097,2026-12-15T19:17:34Z,917591,Le Bunker,2026-12-17T18:00:00Z,2026-12-17T19:00:00Z,4766883,Sarah,Benregaya,sbenregaya@mantrapharma.ca,1.0,,
+126453805,2026-12-15T19:11:42Z,917599,Bureau 35,2026-12-17T14:00:00Z,2026-12-17T22:00:00Z,5253951,Louise ,Bertrand,lbertrand@mantrapharma.ca,1.0,,
+126453795,2026-12-15T19:11:28Z,917599,Bureau 35,2026-12-16T14:00:00Z,2026-12-16T23:00:00Z,5253951,Louise ,Bertrand,lbertrand@mantrapharma.ca,1.0,,
+126451725,2026-12-15T18:33:06Z,1492225,Le Lab,2026-12-15T19:00:00Z,2026-12-15T20:00:00Z,2261513,Luba,Berazneva,lberazneva@mantrapharma.ca,1.0,,
+126451658,2026-12-15T18:30:36Z,917566,Bureau 8,2026-12-17T13:45:00Z,2026-12-17T22:15:00Z,5598910,Karl ,Tamouya,ktamouya@mantrapharma.ca,1.0,,
+126451258,2026-12-15T18:21:23Z,917593,La Créative,2026-12-15T19:00:00Z,2026-12-15T20:00:00Z,2261739,Monica,Pelletier,mpelletier@mantrapharma.ca,1.0,,
 126448633,2026-12-15T17:32:46Z,917589,Mantra Corp,2026-12-16T16:15:00Z,2026-12-16T19:30:00Z,2985077,Vanessa,Brin,vbrin@mantrapharma.ca,1.0,,
 126447571,2026-12-15T17:11:45Z,1492225,Le Lab,2026-12-15T17:00:00Z,2026-12-15T18:00:00Z,2261580,Laurence,Rousseau-Dufresne,ldufresne@mantrapharma.ca,1.0,,
 126445404,2026-12-15T16:35:59Z,1147672,La sportive,2026-12-15T18:00:00Z,2026-12-15T19:30:00Z,3112558,Steffi,Lapierre,slapierre@mantrapharma.ca,1.0,,
