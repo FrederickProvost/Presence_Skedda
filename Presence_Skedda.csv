@@ -1,4 +1,6 @@
 ﻿Booking ID,Date,Space IDs,Space Names,Start Date,End Date,Creator ID,Creator First Name,Creator Last Name,Creator Email,Occurrence Count,Cancelled,Cancelled Date
+126780730,2026-12-24T15:47:24Z,1492223,Bureau 50,2027-01-07T13:00:00Z,2027-01-07T22:00:00Z,2261342,Ingrid,Gaillard,igaillard@mantrapharma.ca,1.0,,
+126780728,2026-12-24T15:47:08Z,1492223,Bureau 50,2027-01-06T13:00:00Z,2027-01-06T22:00:00Z,2261342,Ingrid,Gaillard,igaillard@mantrapharma.ca,1.0,,
 126777538,2026-12-24T10:51:24Z,917564,Bureau 6,2027-01-05T12:30:00Z,2027-01-05T21:30:00Z,3857766,Nicolas,DECAMPS,ndecamps@mantrapharma.ca,9.0,,
 126607856,2026-12-23T20:31:47Z,1550736,Bureau 46,2026-12-23T13:30:00Z,2026-12-23T20:45:00Z,5898318,Audrey,Croteau-Villeneuve,acroteau@mantrapharma.ca,1.0,,
 126753290,2026-12-23T12:50:57Z,917555,Bureau Fermé 2,2026-12-23T13:30:00Z,2026-12-23T22:00:00Z,4447365,Audrey,Beauchemin,abeauchemin@mantrapharma.ca,1.0,,
